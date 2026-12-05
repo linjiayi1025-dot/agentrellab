@@ -1,0 +1,302 @@
+[
+  {
+    "fault_rate": 0.0,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03360002301633358,
+    "total_faults": 0,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.0,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03339990507811308,
+    "total_faults": 0,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.0,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.033100019209086895,
+    "total_faults": 0,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.0,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03329990431666374,
+    "total_faults": 0,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.0,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03290001768618822,
+    "total_faults": 0,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.1,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 0.775,
+    "mean_steps": 3.3,
+    "p50_latency_ms": 0.03799994010478258,
+    "total_faults": 18,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.1,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 0.875,
+    "mean_steps": 3.275,
+    "p50_latency_ms": 0.03739993553608656,
+    "total_faults": 18,
+    "healed": 5
+  },
+  {
+    "fault_rate": 0.1,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 0.925,
+    "mean_steps": 3.275,
+    "p50_latency_ms": 0.04020007327198982,
+    "total_faults": 18,
+    "healed": 5
+  },
+  {
+    "fault_rate": 0.1,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03860006108880043,
+    "total_faults": 16,
+    "healed": 4
+  },
+  {
+    "fault_rate": 0.1,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 1.0,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03760005347430706,
+    "total_faults": 16,
+    "healed": 4
+  },
+  {
+    "fault_rate": 0.2,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 0.625,
+    "mean_steps": 3.4,
+    "p50_latency_ms": 0.03800005652010441,
+    "total_faults": 33,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.2,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 0.8,
+    "mean_steps": 3.35,
+    "p50_latency_ms": 0.037100049667060375,
+    "total_faults": 35,
+    "healed": 14
+  },
+  {
+    "fault_rate": 0.2,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.35,
+    "p50_latency_ms": 0.0420999713242054,
+    "total_faults": 35,
+    "healed": 14
+  },
+  {
+    "fault_rate": 0.2,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.04429998807609081,
+    "total_faults": 31,
+    "healed": 14
+  },
+  {
+    "fault_rate": 0.2,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.03979995381087065,
+    "total_faults": 31,
+    "healed": 14
+  },
+  {
+    "fault_rate": 0.3,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 0.5,
+    "mean_steps": 3.6,
+    "p50_latency_ms": 0.03769993782043457,
+    "total_faults": 47,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.3,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 0.675,
+    "mean_steps": 3.55,
+    "p50_latency_ms": 0.039199949242174625,
+    "total_faults": 51,
+    "healed": 19
+  },
+  {
+    "fault_rate": 0.3,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 0.875,
+    "mean_steps": 3.55,
+    "p50_latency_ms": 0.04740001168102026,
+    "total_faults": 51,
+    "healed": 19
+  },
+  {
+    "fault_rate": 0.3,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.04340009763836861,
+    "total_faults": 46,
+    "healed": 17
+  },
+  {
+    "fault_rate": 0.3,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.04309997893869877,
+    "total_faults": 46,
+    "healed": 17
+  },
+  {
+    "fault_rate": 0.4,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 0.275,
+    "mean_steps": 3.625,
+    "p50_latency_ms": 0.03820005804300308,
+    "total_faults": 65,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.4,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 0.5,
+    "mean_steps": 3.55,
+    "p50_latency_ms": 0.041199964471161366,
+    "total_faults": 73,
+    "healed": 28
+  },
+  {
+    "fault_rate": 0.4,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 0.85,
+    "mean_steps": 3.55,
+    "p50_latency_ms": 0.06889994256198406,
+    "total_faults": 73,
+    "healed": 28
+  },
+  {
+    "fault_rate": 0.4,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.061700004152953625,
+    "total_faults": 64,
+    "healed": 23
+  },
+  {
+    "fault_rate": 0.4,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 0.95,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.05209993105381727,
+    "total_faults": 63,
+    "healed": 22
+  },
+  {
+    "fault_rate": 0.5,
+    "config": "naive",
+    "n_tasks": 40,
+    "success_rate": 0.25,
+    "mean_steps": 3.525,
+    "p50_latency_ms": 0.03769993782043457,
+    "total_faults": 73,
+    "healed": 0
+  },
+  {
+    "fault_rate": 0.5,
+    "config": "retry",
+    "n_tasks": 40,
+    "success_rate": 0.425,
+    "mean_steps": 3.625,
+    "p50_latency_ms": 0.041899969801306725,
+    "total_faults": 93,
+    "healed": 37
+  },
+  {
+    "fault_rate": 0.5,
+    "config": "retry+schema",
+    "n_tasks": 40,
+    "success_rate": 0.75,
+    "mean_steps": 3.625,
+    "p50_latency_ms": 0.05159992724657059,
+    "total_faults": 93,
+    "healed": 37
+  },
+  {
+    "fault_rate": 0.5,
+    "config": "retry+schema+sanitize",
+    "n_tasks": 40,
+    "success_rate": 0.925,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.05310005508363247,
+    "total_faults": 74,
+    "healed": 28
+  },
+  {
+    "fault_rate": 0.5,
+    "config": "retry+schema+sanitize+breaker",
+    "n_tasks": 40,
+    "success_rate": 0.925,
+    "mean_steps": 3.0,
+    "p50_latency_ms": 0.05089992191642523,
+    "total_faults": 73,
+    "healed": 27
+  }
+]
